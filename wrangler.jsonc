@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "worker",
+	"name": "dongfangyuechu-worker",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-11-07",
 	"compatibility_flags": [
